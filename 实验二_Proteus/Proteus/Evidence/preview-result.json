@@ -1,0 +1,1110 @@
+{
+  "netlist": {
+    "parts": {
+      "C1": {
+        "device": "CAP",
+        "value": "22p",
+        "properties": {
+          "EID": "13",
+          "PACKAGE": "CAP10"
+        }
+      },
+      "C2": {
+        "device": "CAP",
+        "value": "22p",
+        "properties": {
+          "EID": "14",
+          "PACKAGE": "CAP10"
+        }
+      },
+      "C3": {
+        "device": "CAP-ELEC",
+        "value": "20u",
+        "properties": {
+          "EID": "15",
+          "PACKAGE": "ELEC-RAD10"
+        }
+      },
+      "D1": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "2",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D2": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "4",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D3": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "6",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D4": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "8",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D5": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "A",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D6": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "C",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D7": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "E",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "D8": {
+        "device": "LED-RED",
+        "value": "LED-RED",
+        "properties": {
+          "BV": "4V",
+          "DRIVE": "1",
+          "EID": "10",
+          "IMAX": "10mA",
+          "ROFF": "100k",
+          "RS": "3",
+          "TLITMIN": "10m",
+          "VF": "2.2V"
+        }
+      },
+      "R1": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "3",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R2": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "5",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R3": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "7",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R4": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "9",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R5": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "B",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R6": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "D",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R7": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "F",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R8": {
+        "device": "RES",
+        "value": "470",
+        "properties": {
+          "EID": "11",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "R9": {
+        "device": "RES",
+        "value": "1k",
+        "properties": {
+          "EID": "16",
+          "PACKAGE": "RES40",
+          "PRIMTYPE": "RESISTOR"
+        }
+      },
+      "SW1": {
+        "device": "BUTTON",
+        "value": "RESET",
+        "properties": {
+          "DEC": "1",
+          "EID": "17",
+          "INC": "0",
+          "PACKAGE": "NULL",
+          "R(0)": "100M",
+          "R(1)": "100m",
+          "STATE": "0",
+          "TSWITCH": "1m"
+        }
+      },
+      "U1": {
+        "device": "AT89C52",
+        "value": "AT89C52",
+        "properties": {
+          "CLOCK": "12MHz",
+          "CODEGEN": "ASEM51",
+          "DBG_FETCH": "0",
+          "DBG_TRACE": "0",
+          "EEPROM": "0",
+          "EID": "1",
+          "HWDOG": "0",
+          "IRAM": "256",
+          "ITFMOD": "AT89",
+          "MODDLL": "MCS8051.DLL",
+          "PACKAGE": "DIL40",
+          "PROGRAM": "flow_500.hex",
+          "ROM": "8192",
+          "TRACE_DEFAULT": "1",
+          "X2": "0",
+          "XRAM": "0"
+        }
+      },
+      "X1": {
+        "device": "CRYSTAL",
+        "value": "12MHz",
+        "properties": {
+          "EID": "12",
+          "FREQ": "12MHz",
+          "PACKAGE": "XTAL18"
+        }
+      }
+    },
+    "nets": [
+      {
+        "name": "#00002",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "OP",
+            "pin": "ALE"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00004",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "OP",
+            "pin": "$PSEN$"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00006",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.0/AD0"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00007",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.1/AD1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00008",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.2/AD2"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00009",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.3/AD3"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00010",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.4/AD4"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00011",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.5/AD5"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00012",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.6/AD6"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00013",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P0.7/AD7"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00022",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.0/RXD"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00023",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.1/TXD"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00024",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.2/$INT0$"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00025",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.3/$INT1$"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00026",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.4/T0"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00027",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.7/$RD$"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00028",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.6/$WR$"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00029",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P3.5/T1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00032",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.7/A15"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00033",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.0/A8"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00034",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.1/A9"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00035",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.2/A10"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00036",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.3/A11"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00037",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.4/A12"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00038",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.5/A13"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00039",
+        "pins": [
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P2.6/A14"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00042",
+        "pins": [
+          {
+            "ref": "D1",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R1",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00045",
+        "pins": [
+          {
+            "ref": "D2",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R2",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00048",
+        "pins": [
+          {
+            "ref": "D3",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R3",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00051",
+        "pins": [
+          {
+            "ref": "D4",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R4",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00054",
+        "pins": [
+          {
+            "ref": "D5",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R5",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00057",
+        "pins": [
+          {
+            "ref": "D6",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R6",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00060",
+        "pins": [
+          {
+            "ref": "D7",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R7",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "#00063",
+        "pins": [
+          {
+            "ref": "D8",
+            "kind": "PS",
+            "pin": "A"
+          },
+          {
+            "ref": "R8",
+            "kind": "PS",
+            "pin": "1"
+          }
+        ],
+        "terminals": [],
+        "properties": {}
+      },
+      {
+        "name": "P1_0",
+        "pins": [
+          {
+            "ref": "D1",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.0/T2"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_0",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_1",
+        "pins": [
+          {
+            "ref": "D2",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.1/T2EX"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_1",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_2",
+        "pins": [
+          {
+            "ref": "D3",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.2"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_2",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_3",
+        "pins": [
+          {
+            "ref": "D4",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.3"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_3",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_4",
+        "pins": [
+          {
+            "ref": "D5",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.4"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_4",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_5",
+        "pins": [
+          {
+            "ref": "D6",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.5"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_5",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_6",
+        "pins": [
+          {
+            "ref": "D7",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.6"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_6",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "P1_7",
+        "pins": [
+          {
+            "ref": "D8",
+            "kind": "PS",
+            "pin": "K"
+          },
+          {
+            "ref": "U1",
+            "kind": "IO",
+            "pin": "P1.7"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "P1_7",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "XTAL2",
+        "pins": [
+          {
+            "ref": "X1",
+            "kind": "PS",
+            "pin": "1"
+          },
+          {
+            "ref": "C2",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "kind": "OP",
+            "pin": "XTAL2"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "XTAL2",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "XTAL1",
+        "pins": [
+          {
+            "ref": "X1",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "C1",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "kind": "IP",
+            "pin": "XTAL1"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "XTAL1",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "RESET",
+        "pins": [
+          {
+            "ref": "SW1",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "C3",
+            "kind": "PS",
+            "pin": "-"
+          },
+          {
+            "ref": "R9",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "kind": "IP",
+            "pin": "RST"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "RESET",
+            "kind": "GT"
+          }
+        ],
+        "properties": {}
+      },
+      {
+        "name": "GND",
+        "pins": [
+          {
+            "ref": "R9",
+            "kind": "PS",
+            "pin": "1"
+          },
+          {
+            "ref": "C2",
+            "kind": "PS",
+            "pin": "1"
+          },
+          {
+            "ref": "C1",
+            "kind": "PS",
+            "pin": "1"
+          },
+          {
+            "ref": "U1",
+            "kind": "PP",
+            "pin": "GND"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "GND",
+            "kind": "PR"
+          }
+        ],
+        "properties": {
+          "CLASS": "POWER"
+        }
+      },
+      {
+        "name": "VCC",
+        "pins": [
+          {
+            "ref": "SW1",
+            "kind": "PS",
+            "pin": "1"
+          },
+          {
+            "ref": "C3",
+            "kind": "PS",
+            "pin": "+"
+          },
+          {
+            "ref": "R8",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R7",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R6",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R5",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R4",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R3",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R2",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "R1",
+            "kind": "PS",
+            "pin": "2"
+          },
+          {
+            "ref": "U1",
+            "kind": "PP",
+            "pin": "VCC"
+          },
+          {
+            "ref": "U1",
+            "kind": "IP",
+            "pin": "$EA$"
+          }
+        ],
+        "terminals": [
+          {
+            "name": "VCC",
+            "kind": "PR"
+          }
+        ],
+        "properties": {
+          "CLASS": "POWER"
+        }
+      }
+    ]
+  },
+  "run": {
+    "state": "paused",
+    "simulation_seconds": 0.25,
+    "timer_remaining_seconds": 2.7755575615628914e-17,
+    "clock_initialized": true,
+    "actual_time_verified": true,
+    "native_state": 3,
+    "native_clock": "VSMDEBUG-double-seconds",
+    "pid": 44200,
+    "profile": "proteus-8.17-sp2-37159",
+    "completion": "timer_roundoff_pause",
+    "roundoff_remaining_seconds": 2.7755575615628914e-17,
+    "requested_seconds": 0.2,
+    "start_seconds": 0.05,
+    "end_seconds": 0.25,
+    "actual_elapsed_seconds": 0.2,
+    "overshoot_seconds": 0.0,
+    "tolerance_seconds": 0.003
+  },
+  "error": "Proteus PID 44200 did not exit: [{\"hwnd\": 5508992, \"title\": \"DDE Server Window\", \"raw_title\": \"DDE Server Window\", \"cls\": \"OleDdeWndClass\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2365260, \"title\": \"GDI+ Window (PDS.EXE)\", \"raw_title\": \"GDI+ Window (PDS.EXE)\", \"cls\": \"GDI+ Hook Window Class\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2495350, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2100026, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2556158, \"title\": \"\", \"raw_title\": \"\", \"cls\": \"QEventDispatcherWin32_Internal_Widget2078836208\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2491264, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 1972710, \"title\": \"MSCTFIME UI\", \"raw_title\": \"MSCTFIME UI\", \"cls\": \"MSCTFIME UI\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 6361844, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}]",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\16113\\.codex\\tools\\fish-proteus817-skill\\tools\\experiment2_preview.py\", line 14, in <module>\n    s.close();r['log']=sim.log()\n    ^^^^^^^^^\n  File \"C:\\Users\\16113\\.codex\\tools\\fish-proteus817-skill\\runtime_adaptation\\generic.py\", line 196, in close\n    result=self._desktop.close()\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\16113\\.codex\\tools\\fish-proteus817-skill\\runtime_adaptation\\session.py\", line 274, in close\n    raise TimeoutError(f\"Proteus PID {self.pid} did not exit: {json.dumps(native.windows(self.pid))}\")\nTimeoutError: Proteus PID 44200 did not exit: [{\"hwnd\": 5508992, \"title\": \"DDE Server Window\", \"raw_title\": \"DDE Server Window\", \"cls\": \"OleDdeWndClass\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2365260, \"title\": \"GDI+ Window (PDS.EXE)\", \"raw_title\": \"GDI+ Window (PDS.EXE)\", \"cls\": \"GDI+ Hook Window Class\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2495350, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2100026, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2556158, \"title\": \"\", \"raw_title\": \"\", \"cls\": \"QEventDispatcherWin32_Internal_Widget2078836208\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2491264, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 1972710, \"title\": \"MSCTFIME UI\", \"raw_title\": \"MSCTFIME UI\", \"cls\": \"MSCTFIME UI\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 6361844, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}]\n",
+  "close_error": "Proteus PID 44200: [{\"hwnd\": 5508992, \"title\": \"DDE Server Window\", \"raw_title\": \"DDE Server Window\", \"cls\": \"OleDdeWndClass\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2365260, \"title\": \"GDI+ Window (PDS.EXE)\", \"raw_title\": \"GDI+ Window (PDS.EXE)\", \"cls\": \"GDI+ Hook Window Class\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2495350, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2100026, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2556158, \"title\": \"\", \"raw_title\": \"\", \"cls\": \"QEventDispatcherWin32_Internal_Widget2078836208\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2491264, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 1972710, \"title\": \"MSCTFIME UI\", \"raw_title\": \"MSCTFIME UI\", \"cls\": \"MSCTFIME UI\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 6361844, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}]"
+}

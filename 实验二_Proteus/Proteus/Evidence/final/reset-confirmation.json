@@ -1,0 +1,171 @@
+{
+  "samples": [
+    {
+      "label": "before",
+      "run": {
+        "state": "paused",
+        "simulation_seconds": 2.2525,
+        "timer_remaining_seconds": -0.0024999999999992806,
+        "clock_initialized": true,
+        "actual_time_verified": true,
+        "native_state": 3,
+        "native_clock": "VSMDEBUG-double-seconds",
+        "pid": 21312,
+        "profile": "proteus-8.17-sp2-37159",
+        "completion": "native-timer-paused",
+        "requested_seconds": 2.2,
+        "start_seconds": 0.05,
+        "end_seconds": 2.2525,
+        "actual_elapsed_seconds": 2.2025,
+        "overshoot_seconds": 0.0024999999999999467,
+        "tolerance_seconds": 0.003
+      },
+      "screenshot": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Proteus\\Evidence\\final\\reset_confirm_before.png",
+      "observed_lit_leds": [
+        5
+      ],
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "led_classification": "stable observed state"
+    },
+    {
+      "label": "held",
+      "run": {
+        "state": "paused",
+        "simulation_seconds": 2.3549999999999995,
+        "timer_remaining_seconds": -0.002499999999999586,
+        "clock_initialized": true,
+        "actual_time_verified": true,
+        "native_state": 3,
+        "native_clock": "VSMDEBUG-double-seconds",
+        "pid": 21312,
+        "profile": "proteus-8.17-sp2-37159",
+        "completion": "native-timer-paused",
+        "requested_seconds": 0.1,
+        "start_seconds": 2.2525,
+        "end_seconds": 2.3549999999999995,
+        "actual_elapsed_seconds": 0.10249999999999959,
+        "overshoot_seconds": 0.0024999999999995026,
+        "tolerance_seconds": 0.003
+      },
+      "screenshot": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Proteus\\Evidence\\final\\reset_confirm_held.png",
+      "observed_lit_leds": [
+        5
+      ],
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "led_classification": "stable observed state"
+    },
+    {
+      "label": "released",
+      "run": {
+        "state": "paused",
+        "simulation_seconds": 2.505255206735873,
+        "timer_remaining_seconds": -0.00025520673587331455,
+        "clock_initialized": true,
+        "actual_time_verified": true,
+        "native_state": 3,
+        "native_clock": "VSMDEBUG-double-seconds",
+        "pid": 21312,
+        "profile": "proteus-8.17-sp2-37159",
+        "completion": "native-timer-paused",
+        "requested_seconds": 0.15,
+        "start_seconds": 2.3549999999999995,
+        "end_seconds": 2.505255206735873,
+        "actual_elapsed_seconds": 0.15025520673587334,
+        "overshoot_seconds": 0.00025520673587342557,
+        "tolerance_seconds": 0.003
+      },
+      "screenshot": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Proteus\\Evidence\\final\\reset_confirm_released.png",
+      "observed_lit_leds": [],
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        121,
+        96,
+        96,
+        96
+      ],
+      "led_classification": "inconclusive near transition"
+    },
+    {
+      "label": "continued",
+      "run": {
+        "state": "paused",
+        "simulation_seconds": 3.005510413471745,
+        "timer_remaining_seconds": -0.0002552067358720933,
+        "clock_initialized": true,
+        "actual_time_verified": true,
+        "native_state": 3,
+        "native_clock": "VSMDEBUG-double-seconds",
+        "pid": 21312,
+        "profile": "proteus-8.17-sp2-37159",
+        "completion": "native-timer-paused",
+        "requested_seconds": 0.5,
+        "start_seconds": 2.505255206735873,
+        "end_seconds": 3.005510413471745,
+        "actual_elapsed_seconds": 0.5002552067358721,
+        "overshoot_seconds": 0.0002552067358720933,
+        "tolerance_seconds": 0.003
+      },
+      "screenshot": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Proteus\\Evidence\\final\\reset_confirm_continued.png",
+      "observed_lit_leds": [],
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        121,
+        121,
+        96
+      ],
+      "led_classification": "inconclusive near transition"
+    }
+  ],
+  "press": {
+    "ref": "SW1",
+    "state": 1,
+    "changed": true,
+    "command_time_seconds": 2.2525
+  },
+  "release": {
+    "ref": "SW1",
+    "state": 0,
+    "changed": true,
+    "command_time_seconds": 2.3549999999999995
+  },
+  "stopped": {
+    "state": "stopped",
+    "simulation_seconds": null,
+    "timer_remaining_seconds": null,
+    "clock_initialized": false,
+    "actual_time_verified": false,
+    "native_state": null,
+    "native_clock": "VSMDEBUG-double-seconds",
+    "pid": 21312,
+    "profile": "proteus-8.17-sp2-37159"
+  },
+  "close_error": "Proteus PID 21312 did not exit: [{\"hwnd\": 4654850, \"title\": \"DDE Server Window\", \"raw_title\": \"DDE Server Window\", \"cls\": \"OleDdeWndClass\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 8591716, \"title\": \"GDI+ Window (PDS.EXE)\", \"raw_title\": \"GDI+ Window (PDS.EXE)\", \"cls\": \"GDI+ Hook Window Class\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 7343838, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 2166232, \"title\": \"PDS\", \"raw_title\": \"PDS\", \"cls\": \"QWidget\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 15665508, \"title\": \"\", \"raw_title\": \"\", \"cls\": \"QEventDispatcherWin32_Internal_Widget2078836208\", \"visible\": false, \"control_id\": 0, \"enabled\": true, \"children\": []}, {\"hwnd\": 8197592, \"title\": \"MSCTFIME UI\", \"raw_title\": \"MSCTFIME UI\", \"cls\": \"MSCTFIME UI\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 4655896, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}, {\"hwnd\": 3478888, \"title\": \"Default IME\", \"raw_title\": \"Default IME\", \"cls\": \"IME\", \"visible\": false, \"control_id\": 0, \"enabled\": false, \"children\": []}]",
+  "normal_close": false,
+  "reset_restart_verified": false,
+  "conclusion": "RST input changed; restart from D1 was not observed. Do not claim button reset passed."
+}

@@ -1,0 +1,2652 @@
+{
+  "revision": "736a9a58747abb3d5cb84c89e799fd12e454f2c5cbfd31437d36d89058ff7c21",
+  "source_sha256": "b7efbd2fdbca1966de4ca7bb445e5207ae851056f3821f1d10e7057d5b792a59",
+  "coordinate_unit": "proteus_native_integer",
+  "units_per_mm": 100000,
+  "components": [
+    {
+      "ref": "U1",
+      "device": "AT89C52",
+      "value": "AT89C52",
+      "position": {
+        "x": 0,
+        "y": 4000000
+      },
+      "properties": {
+        "PRIMITIVE": "DIGITAL",
+        "PACKAGE": "DIL40",
+        "TRACE_DEFAULT": "1",
+        "MODDLL": "MCS8051.DLL",
+        "DBG_TRACE": "0",
+        "DBG_FETCH": "0",
+        "CODEGEN": "ASEM51",
+        "X2": "0",
+        "HWDOG": "0",
+        "ROM": "8192",
+        "IRAM": "256",
+        "XRAM": "0",
+        "EEPROM": "0",
+        "ITFMOD": "AT89",
+        "CLOCK": "12MHz",
+        "PROGRAM": "alternate_500.hex"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D1",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": 4000000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R1",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": 4000000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D2",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": 2730000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R2",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": 2730000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D3",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": 1460000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R3",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": 1460000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D4",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": 190000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R4",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": 190000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D5",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": -1080000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R5",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": -1080000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D6",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": -2350000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R6",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": -2350000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D7",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": -3620000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R7",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": -3620000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "D8",
+      "device": "LED-RED",
+      "value": "LED-RED",
+      "position": {
+        "x": 7500000,
+        "y": -4890000
+      },
+      "properties": {
+        "MODFILE": "LEDA",
+        "VF": "2.2V",
+        "IMAX": "10mA",
+        "ROFF": "100k",
+        "RS": "3",
+        "BV": "4V",
+        "TLITMIN": "10m",
+        "DRIVE": "1"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R8",
+      "device": "RES",
+      "value": "470",
+      "position": {
+        "x": 10000000,
+        "y": -4890000
+      },
+      "properties": {
+        "VALUE": "470",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "X1",
+      "device": "CRYSTAL",
+      "value": "12MHz",
+      "position": {
+        "x": -3000000,
+        "y": 3365000
+      },
+      "properties": {
+        "MODFILE": "CRYSTAL.MDF",
+        "PACKAGE": "XTAL18",
+        "FREQ": "12MHz"
+      },
+      "rotation_raw": 900
+    },
+    {
+      "ref": "C1",
+      "device": "CAP",
+      "value": "22p",
+      "position": {
+        "x": -5500000,
+        "y": 3873000
+      },
+      "properties": {
+        "VALUE": "22p",
+        "PRIMITIVE": "ANALOGUE,CAPACITOR",
+        "PACKAGE": "CAP10"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "C2",
+      "device": "CAP",
+      "value": "22p",
+      "position": {
+        "x": -5500000,
+        "y": 2857000
+      },
+      "properties": {
+        "VALUE": "22p",
+        "PRIMITIVE": "ANALOGUE,CAPACITOR",
+        "PACKAGE": "CAP10"
+      },
+      "rotation_raw": 0
+    },
+    {
+      "ref": "C3",
+      "device": "CAP-ELEC",
+      "value": "20u",
+      "position": {
+        "x": -3500000,
+        "y": 600000
+      },
+      "properties": {
+        "VALUE": "20u",
+        "PRIMITIVE": "ANALOGUE,CAPACITOR",
+        "PACKAGE": "ELEC-RAD10"
+      },
+      "rotation_raw": 2700
+    },
+    {
+      "ref": "R9",
+      "device": "RES",
+      "value": "1k",
+      "position": {
+        "x": -3500000,
+        "y": -1300000
+      },
+      "properties": {
+        "VALUE": "1k",
+        "PRIMITIVE": "ANALOG",
+        "PRIMTYPE": "RESISTOR",
+        "PACKAGE": "RES40"
+      },
+      "rotation_raw": 900
+    },
+    {
+      "ref": "SW1",
+      "device": "BUTTON",
+      "value": "RESET",
+      "position": {
+        "x": -8000000,
+        "y": 0
+      },
+      "properties": {
+        "STATE": "0",
+        "PRIMITIVE": "PASSIVE,RTSWITCH",
+        "R(0)": "100M",
+        "R(1)": "100m",
+        "TSWITCH": "1m",
+        "PACKAGE": "NULL",
+        "INC": "0",
+        "DEC": "1"
+      },
+      "rotation_raw": 0
+    }
+  ],
+  "pins": {
+    "U1": [
+      {
+        "name": "XTAL2",
+        "number": "18",
+        "position": [
+          -508000,
+          2984000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "XTAL1",
+        "number": "19",
+        "position": [
+          -508000,
+          3746000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "ALE",
+        "number": "30",
+        "position": [
+          -508000,
+          444000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "$EA$",
+        "number": "31",
+        "position": [
+          -508000,
+          190000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "$PSEN$",
+        "number": "29",
+        "position": [
+          -508000,
+          698000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "RST",
+        "number": "9",
+        "position": [
+          -508000,
+          1968000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P0.0/AD0",
+        "number": "39",
+        "position": [
+          4064000,
+          3746000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.1/AD1",
+        "number": "38",
+        "position": [
+          4064000,
+          3492000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.2/AD2",
+        "number": "37",
+        "position": [
+          4064000,
+          3238000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.3/AD3",
+        "number": "36",
+        "position": [
+          4064000,
+          2984000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.4/AD4",
+        "number": "35",
+        "position": [
+          4064000,
+          2730000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.5/AD5",
+        "number": "34",
+        "position": [
+          4064000,
+          2476000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.6/AD6",
+        "number": "33",
+        "position": [
+          4064000,
+          2222000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P0.7/AD7",
+        "number": "32",
+        "position": [
+          4064000,
+          1968000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P1.0/T2",
+        "number": "1",
+        "position": [
+          -508000,
+          -826000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.1/T2EX",
+        "number": "2",
+        "position": [
+          -508000,
+          -1080000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.2",
+        "number": "3",
+        "position": [
+          -508000,
+          -1334000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.3",
+        "number": "4",
+        "position": [
+          -508000,
+          -1588000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.4",
+        "number": "5",
+        "position": [
+          -508000,
+          -1842000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.5",
+        "number": "6",
+        "position": [
+          -508000,
+          -2096000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.6",
+        "number": "7",
+        "position": [
+          -508000,
+          -2350000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P1.7",
+        "number": "8",
+        "position": [
+          -508000,
+          -2604000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "P3.0/RXD",
+        "number": "10",
+        "position": [
+          4064000,
+          -826000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.1/TXD",
+        "number": "11",
+        "position": [
+          4064000,
+          -1080000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.2/$INT0$",
+        "number": "12",
+        "position": [
+          4064000,
+          -1334000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.3/$INT1$",
+        "number": "13",
+        "position": [
+          4064000,
+          -1588000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.4/T0",
+        "number": "14",
+        "position": [
+          4064000,
+          -1842000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.7/$RD$",
+        "number": "17",
+        "position": [
+          4064000,
+          -2604000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.6/$WR$",
+        "number": "16",
+        "position": [
+          4064000,
+          -2350000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P3.5/T1",
+        "number": "15",
+        "position": [
+          4064000,
+          -2096000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "VCC",
+        "number": "40",
+        "position": [
+          1778000,
+          4508000
+        ],
+        "direction": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "GND",
+        "number": "20",
+        "position": [
+          1778000,
+          -3366000
+        ],
+        "direction": [
+          0,
+          -1
+        ]
+      },
+      {
+        "name": "P2.7/A15",
+        "number": "28",
+        "position": [
+          4064000,
+          -318000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.0/A8",
+        "number": "21",
+        "position": [
+          4064000,
+          1460000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.1/A9",
+        "number": "22",
+        "position": [
+          4064000,
+          1206000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.2/A10",
+        "number": "23",
+        "position": [
+          4064000,
+          952000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.3/A11",
+        "number": "24",
+        "position": [
+          4064000,
+          698000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.4/A12",
+        "number": "25",
+        "position": [
+          4064000,
+          444000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.5/A13",
+        "number": "26",
+        "position": [
+          4064000,
+          190000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "P2.6/A14",
+        "number": "27",
+        "position": [
+          4064000,
+          -64000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D1": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          4000000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          4000000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R1": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          4000000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          4000000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D2": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          2730000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          2730000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R2": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          2730000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          2730000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D3": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          1460000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          1460000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R3": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          1460000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          1460000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D4": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          190000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          190000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R4": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          190000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          190000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D5": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          -1080000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          -1080000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R5": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          -1080000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          -1080000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D6": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          -2350000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          -2350000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R6": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          -2350000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          -2350000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D7": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          -3620000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          -3620000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R7": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          -3620000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          -3620000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "D8": [
+      {
+        "name": "A",
+        "number": "",
+        "position": [
+          8008000,
+          -4890000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "K",
+        "number": "",
+        "position": [
+          6992000,
+          -4890000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "R8": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          9492000,
+          -4890000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          10762000,
+          -4890000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ],
+    "X1": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          -3000000,
+          2857000
+        ],
+        "direction": [
+          0,
+          -1
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          -3000000,
+          3873000
+        ],
+        "direction": [
+          0,
+          1
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          -4992000,
+          3873000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          -6008000,
+          3873000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          -4992000,
+          2857000
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      },
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          -6008000,
+          2857000
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "C3": [
+      {
+        "name": "+",
+        "number": "",
+        "position": [
+          -3500000,
+          1108000
+        ],
+        "direction": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "-",
+        "number": "",
+        "position": [
+          -3500000,
+          92000
+        ],
+        "direction": [
+          0,
+          -1
+        ]
+      }
+    ],
+    "R9": [
+      {
+        "name": "1",
+        "number": "1",
+        "position": [
+          -3500000,
+          -1808000
+        ],
+        "direction": [
+          0,
+          -1
+        ]
+      },
+      {
+        "name": "2",
+        "number": "2",
+        "position": [
+          -3500000,
+          -538000
+        ],
+        "direction": [
+          0,
+          1
+        ]
+      }
+    ],
+    "SW1": [
+      {
+        "name": "1",
+        "number": "",
+        "position": [
+          -8635000,
+          0
+        ],
+        "direction": [
+          -1,
+          0
+        ]
+      },
+      {
+        "name": "2",
+        "number": "",
+        "position": [
+          -7365000,
+          0
+        ],
+        "direction": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "connections": [
+    {
+      "first": [
+        "D1",
+        "A"
+      ],
+      "second": [
+        "R1",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D2",
+        "A"
+      ],
+      "second": [
+        "R2",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D3",
+        "A"
+      ],
+      "second": [
+        "R3",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D4",
+        "A"
+      ],
+      "second": [
+        "R4",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D5",
+        "A"
+      ],
+      "second": [
+        "R5",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D6",
+        "A"
+      ],
+      "second": [
+        "R6",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D7",
+        "A"
+      ],
+      "second": [
+        "R7",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "D8",
+        "A"
+      ],
+      "second": [
+        "R8",
+        "1"
+      ],
+      "points": null
+    },
+    {
+      "first": [
+        "C1",
+        "2"
+      ],
+      "second": [
+        "X1",
+        "2"
+      ],
+      "points": null,
+      "labels": [
+        {
+          "text": "XTAL1",
+          "_pin": [
+            "C1",
+            "2"
+          ],
+          "auto_position": true,
+          "position": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "first": [
+        "C2",
+        "2"
+      ],
+      "second": [
+        "X1",
+        "1"
+      ],
+      "points": null,
+      "labels": [
+        {
+          "text": "XTAL2",
+          "_pin": [
+            "C2",
+            "2"
+          ],
+          "auto_position": true,
+          "position": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "first": [
+        "C3",
+        "-"
+      ],
+      "second": [
+        "R9",
+        "2"
+      ],
+      "points": null,
+      "labels": [
+        {
+          "text": "RESET",
+          "_pin": [
+            "C3",
+            "-"
+          ],
+          "auto_position": true,
+          "position": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "nets": [
+    [
+      [
+        "U1",
+        "ALE"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "$PSEN$"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.0/AD0"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.1/AD1"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.2/AD2"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.3/AD3"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.4/AD4"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.5/AD5"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.6/AD6"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P0.7/AD7"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.0/RXD"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.1/TXD"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.2/$INT0$"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.3/$INT1$"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.4/T0"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.7/$RD$"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.6/$WR$"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P3.5/T1"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "VCC"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "GND"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.7/A15"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.0/A8"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.1/A9"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.2/A10"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.3/A11"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.4/A12"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.5/A13"
+      ]
+    ],
+    [
+      [
+        "U1",
+        "P2.6/A14"
+      ]
+    ],
+    [
+      [
+        "D1",
+        "A"
+      ],
+      [
+        "R1",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D2",
+        "A"
+      ],
+      [
+        "R2",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D3",
+        "A"
+      ],
+      [
+        "R3",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D4",
+        "A"
+      ],
+      [
+        "R4",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D5",
+        "A"
+      ],
+      [
+        "R5",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D6",
+        "A"
+      ],
+      [
+        "R6",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D7",
+        "A"
+      ],
+      [
+        "R7",
+        "1"
+      ]
+    ],
+    [
+      [
+        "D8",
+        "A"
+      ],
+      [
+        "R8",
+        "1"
+      ]
+    ],
+    [
+      [
+        "C3",
+        "+"
+      ],
+      [
+        "R1",
+        "2"
+      ],
+      [
+        "R2",
+        "2"
+      ],
+      [
+        "R3",
+        "2"
+      ],
+      [
+        "R4",
+        "2"
+      ],
+      [
+        "R5",
+        "2"
+      ],
+      [
+        "R6",
+        "2"
+      ],
+      [
+        "R7",
+        "2"
+      ],
+      [
+        "R8",
+        "2"
+      ],
+      [
+        "SW1",
+        "1"
+      ],
+      [
+        "U1",
+        "$EA$"
+      ]
+    ],
+    [
+      [
+        "C3",
+        "-"
+      ],
+      [
+        "R9",
+        "2"
+      ],
+      [
+        "SW1",
+        "2"
+      ],
+      [
+        "U1",
+        "RST"
+      ]
+    ],
+    [
+      [
+        "D1",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.0/T2"
+      ]
+    ],
+    [
+      [
+        "D2",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.1/T2EX"
+      ]
+    ],
+    [
+      [
+        "D3",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.2"
+      ]
+    ],
+    [
+      [
+        "D4",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.3"
+      ]
+    ],
+    [
+      [
+        "D5",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.4"
+      ]
+    ],
+    [
+      [
+        "D6",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.5"
+      ]
+    ],
+    [
+      [
+        "D7",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.6"
+      ]
+    ],
+    [
+      [
+        "D8",
+        "K"
+      ],
+      [
+        "U1",
+        "P1.7"
+      ]
+    ],
+    [
+      [
+        "C1",
+        "1"
+      ],
+      [
+        "C2",
+        "1"
+      ],
+      [
+        "R9",
+        "1"
+      ]
+    ],
+    [
+      [
+        "C1",
+        "2"
+      ],
+      [
+        "U1",
+        "XTAL1"
+      ],
+      [
+        "X1",
+        "2"
+      ]
+    ],
+    [
+      [
+        "C2",
+        "2"
+      ],
+      [
+        "U1",
+        "XTAL2"
+      ],
+      [
+        "X1",
+        "1"
+      ]
+    ]
+  ],
+  "terminals": [
+    {
+      "id": "T1",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "U1",
+        "$EA$"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T2",
+      "kind": "label",
+      "name": "RESET",
+      "pin": [
+        "U1",
+        "RST"
+      ],
+      "position": [
+        -1524000,
+        1968000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T3",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R1",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T4",
+      "kind": "label",
+      "name": "P1_0",
+      "pin": [
+        "D1",
+        "K"
+      ],
+      "position": [
+        6000000,
+        4000000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T5",
+      "kind": "label",
+      "name": "P1_0",
+      "pin": [
+        "U1",
+        "P1.0/T2"
+      ],
+      "position": [
+        -1524000,
+        -826000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T6",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R2",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T7",
+      "kind": "label",
+      "name": "P1_1",
+      "pin": [
+        "D2",
+        "K"
+      ],
+      "position": [
+        6000000,
+        2730000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T8",
+      "kind": "label",
+      "name": "P1_1",
+      "pin": [
+        "U1",
+        "P1.1/T2EX"
+      ],
+      "position": [
+        -1524000,
+        -1080000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T9",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R3",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T10",
+      "kind": "label",
+      "name": "P1_2",
+      "pin": [
+        "D3",
+        "K"
+      ],
+      "position": [
+        6000000,
+        1460000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T11",
+      "kind": "label",
+      "name": "P1_2",
+      "pin": [
+        "U1",
+        "P1.2"
+      ],
+      "position": [
+        -1524000,
+        -1334000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T12",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R4",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T13",
+      "kind": "label",
+      "name": "P1_3",
+      "pin": [
+        "D4",
+        "K"
+      ],
+      "position": [
+        6000000,
+        190000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T14",
+      "kind": "label",
+      "name": "P1_3",
+      "pin": [
+        "U1",
+        "P1.3"
+      ],
+      "position": [
+        -1524000,
+        -1588000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T15",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R5",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T16",
+      "kind": "label",
+      "name": "P1_4",
+      "pin": [
+        "D5",
+        "K"
+      ],
+      "position": [
+        6000000,
+        -1080000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T17",
+      "kind": "label",
+      "name": "P1_4",
+      "pin": [
+        "U1",
+        "P1.4"
+      ],
+      "position": [
+        -1524000,
+        -1842000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T18",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R6",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T19",
+      "kind": "label",
+      "name": "P1_5",
+      "pin": [
+        "D6",
+        "K"
+      ],
+      "position": [
+        6000000,
+        -2350000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T20",
+      "kind": "label",
+      "name": "P1_5",
+      "pin": [
+        "U1",
+        "P1.5"
+      ],
+      "position": [
+        -1524000,
+        -2096000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T21",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R7",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T22",
+      "kind": "label",
+      "name": "P1_6",
+      "pin": [
+        "D7",
+        "K"
+      ],
+      "position": [
+        6000000,
+        -3620000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T23",
+      "kind": "label",
+      "name": "P1_6",
+      "pin": [
+        "U1",
+        "P1.6"
+      ],
+      "position": [
+        -1524000,
+        -2350000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T24",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "R8",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T25",
+      "kind": "label",
+      "name": "P1_7",
+      "pin": [
+        "D8",
+        "K"
+      ],
+      "position": [
+        6000000,
+        -4890000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T26",
+      "kind": "label",
+      "name": "P1_7",
+      "pin": [
+        "U1",
+        "P1.7"
+      ],
+      "position": [
+        -1524000,
+        -2604000
+      ],
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T27",
+      "kind": "ground",
+      "name": "",
+      "pin": [
+        "C1",
+        "1"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T28",
+      "kind": "ground",
+      "name": "",
+      "pin": [
+        "C2",
+        "1"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T29",
+      "kind": "label",
+      "name": "XTAL1",
+      "pin": [
+        "U1",
+        "XTAL1"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T30",
+      "kind": "label",
+      "name": "XTAL2",
+      "pin": [
+        "U1",
+        "XTAL2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T31",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "C3",
+        "+"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T32",
+      "kind": "power",
+      "name": "VCC",
+      "pin": [
+        "SW1",
+        "1"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T33",
+      "kind": "label",
+      "name": "RESET",
+      "pin": [
+        "SW1",
+        "2"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    },
+    {
+      "id": "T34",
+      "kind": "ground",
+      "name": "",
+      "pin": [
+        "R9",
+        "1"
+      ],
+      "position": null,
+      "rotation_raw": null,
+      "rotation": null
+    }
+  ],
+  "power_rails": {
+    "rails": {
+      "VCC": {
+        "voltage": 5.0,
+        "flags": "POWER"
+      },
+      "GND": {
+        "voltage": 0.0,
+        "flags": "POWER"
+      }
+    },
+    "bindings": {
+      "VCC": "VCC",
+      "GND": "GND"
+    },
+    "unknown_lines": []
+  },
+  "wire_labels": [
+    {
+      "text": "XTAL1",
+      "_pin": [
+        "C1",
+        "2"
+      ],
+      "auto_position": true,
+      "position": [
+        0,
+        0
+      ],
+      "owner": [
+        "C1",
+        "2"
+      ]
+    },
+    {
+      "text": "XTAL2",
+      "_pin": [
+        "C2",
+        "2"
+      ],
+      "auto_position": true,
+      "position": [
+        0,
+        0
+      ],
+      "owner": [
+        "C2",
+        "2"
+      ]
+    },
+    {
+      "text": "RESET",
+      "_pin": [
+        "C3",
+        "-"
+      ],
+      "auto_position": true,
+      "position": [
+        0,
+        0
+      ],
+      "owner": [
+        "C3",
+        "-"
+      ]
+    }
+  ],
+  "simulation_options": {
+    "ABSTOL": "1e-12",
+    "BADMOS3": "No",
+    "BYPASS": "Yes",
+    "CHGTOL": "1e-14",
+    "CONLOG": "2",
+    "DEFAD": "0",
+    "DEFAS": "0",
+    "DEFL": "0.0001",
+    "DEFW": "0.0001",
+    "GMIN": "1e-12",
+    "GMINSTEPS": "120",
+    "ITL1": "1000",
+    "ITL2": "50",
+    "ITL4": "10",
+    "LOGSTART": "0",
+    "LOGTIME": "60",
+    "MAXORD": "2",
+    "METHOD": "GEAR",
+    "NOOPITER": "No",
+    "NUMSTEPS": "50",
+    "OLDLIMIT": "No",
+    "PIVREL": "0.001",
+    "PIVTOL": "1e-13",
+    "RELTOL": "0.001",
+    "RSHUNT": "1e+12",
+    "SRCSTEPS": "120",
+    "TDLOWER": "0.9",
+    "TDSCALE": "1",
+    "TDUPPER": "1.1",
+    "TEMP": "27",
+    "TMIN": "1e-18",
+    "TNOM": "27",
+    "TRACE_CONTENTIONS": "1",
+    "TRACE_CONVERGENCE": "1",
+    "TRACE_DCPATHS": "1",
+    "TRACE_ITFMODS": "1",
+    "TRACE_NETTYPES": "1",
+    "TRACE_OPTIONS": "1",
+    "TRACE_PERFORMANCE": "1",
+    "TRACE_SPICELINK": "1",
+    "TRANGMIN": "1e-09",
+    "TRTOL": "7",
+    "TRYTOCOMPACT": "No",
+    "TTOL": "1e-09",
+    "VNTOL": "1e-06"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "project": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\材料核对\\api_compatibility_probe.pdsprj",
+  "note": "Compatibility probe only, not experiment circuit",
+  "session": {
+    "error": "TimeoutError",
+    "message": "Proteus PID 44300: []"
+  },
+  "proteus_version": "8.17.37159",
+  "executable": "D:\\proteus\\Proteus 8 Professional\\BIN\\PDS.EXE",
+  "library_version": "0.2.0",
+  "library_commit": "7439819a7ea4cff47fb9b321d8b0e97ac74fafb2",
+  "library_directory_junction": "C:\\ProgramData\\program\\LIBRARY",
+  "junction_target": "D:\\proteus\\Proteus 8 Professional\\DATA\\LIBRARY",
+  "at89c52_import_error": "Unsupported single-unit package mapping: ELEMENTS=1",
+  "wincore_sha256": "c840c9f8b05a7af31b6e6e7569225c92a11f4b23d2148d11e1181714191e81c9",
+  "timed_run_supported_fingerprint": false,
+  "experiment_simulated": false
+}

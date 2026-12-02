@@ -1,0 +1,52 @@
+# Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keil build products and per-user settings
+[Oo]bjects/
+[Ll]istings/
+[Bb]uild/
+*.obj
+*.lst
+*.m51
+*.M51
+*.lnp
+*.build_log.htm
+*.uvgui*
+*.uvguix*
+*.uvopt
+*.uvoptx
+# Keep the four HEX files beside Proteus projects for direct simulation.
+*.hex
+!实验二_Proteus/Proteus/*.hex
+
+# Proteus session state and intermediate simulation output
+*.workspace
+*.PWI
+*.DBK
+*.SDF
+*.sdf
+*.log
+*.bak
+*.tmp
+*~
+
+# Local credentials and editor/OS files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Duplicate delivery archives
+*.zip
+# Local compatibility probe; keep course handouts and extracted materials.
+/实验二_Proteus/材料核对/api_compatibility_probe.pdsprj

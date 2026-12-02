@@ -1,0 +1,22 @@
+{
+  "alternate_500": {
+    "path": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Build\\alternate_500.hex",
+    "size": 254,
+    "format": "hex"
+  },
+  "flow_1000": {
+    "path": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Build\\flow_1000.hex",
+    "size": 326,
+    "format": "hex"
+  },
+  "flow_250": {
+    "path": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Build\\flow_250.hex",
+    "size": 326,
+    "format": "hex"
+  },
+  "flow_500": {
+    "path": "C:\\Users\\16113\\Desktop\\机械大三\\单片机\\实验二_Proteus\\Build\\flow_500.hex",
+    "size": 352,
+    "format": "hex"
+  }
+}

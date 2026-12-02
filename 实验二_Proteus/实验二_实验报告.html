@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>实验二 Proteus软件使用</title><style>body{font:16px/1.7 "Microsoft YaHei",sans-serif;max-width:1000px;margin:40px auto;padding:20px;color:#172331}h1,h2{color:#18536b}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aaa;padding:8px}pre{white-space:pre-wrap;background:#f2f5f7;padding:18px;font-size:13px}img{max-width:100%}@media print{body{margin:0;padding:0;font-size:11pt}pre{font-size:9pt}h2{break-after:avoid}img,table{break-inside:avoid}}</style><body><h1>实验二 · Proteus软件使用</h1>
+<p>姓名：____________　学号：____________　班级：____________</p>
+<p>验证日期：2026-11-30。环境：Proteus 8.17 SP2（8.17.37159）、Keil C51；使用 proteus817-codex 的本机公开 Python API 建图和仿真。</p>
+<h2>实验目的</h2><p>熟悉 Proteus 原理图、器件属性、程序加载与仿真操作；学习软件延时子程序的编写和调用，观察延时改变对流水灯速度的影响。指导书还涉及 STC-ISP 延时生成工具，本次未实际操作该生成器。</p>
+<h2>实验内容与电路</h2><p>使用 AT89C52、12 MHz、八只 LED 实现往返流水灯，比较 250/500/1000 ms 标称步进间隔，并实现奇偶灯组交替。工程共 23 个元件，包含原图中的晶振、电容、复位电阻及按钮。</p>
+<p>LED 阳极经独立 470 Ω 电阻接 +5 V，阴极依次接 P1.0～P1.7。正文“高电平亮”与原图、参考程序矛盾，本实验按图和参考程序采用低电平亮。EA 接 VCC，隐藏 VCC/GND 已通过原生网表核对。同名网络标签表示电气连接。</p>
+<p>晶振两端分别经 22 pF 接地；RST 经 1 kΩ 接地，20 µF 电容正端接 VCC、负端接 RST，按钮跨接 VCC 与 RST。本机模型帮助说明仿真频率由 MCU 的 CLOCK 属性决定；已设置 12 MHz，未把图上的晶振当作已测得起振的证据。</p>
+<h2>打开与运行</h2><ul>
+<li>完整解压提交包，保持目录结构；用 Proteus 打开 Proteus/flow_500.pdsprj，点击左下角运行按钮。</li>
+<li>观察 D1 到 D8 再返回 D1；停止仿真后分别打开 flow_250.pdsprj、flow_1000.pdsprj 比较速度。</li>
+<li>打开 alternate_500.pdsprj 观察奇偶灯交替。四个工程均已绑定同目录的相对 HEX 路径，无需重新编译。</li>
+<li>要从头开始请停止后重新运行。额外按钮复位测试未确认 MCU 从 D1 重启，不以 SW1 复位作为本次已通过操作。</li>
+<li>需修改程序时，用 Keil 打开 experiment2.uvproj 并选择相应目标；重新编译后，将 Build 中对应 HEX 复制至 Proteus 目录再重启仿真。</li></ul>
+<h2>程序流程</h2><p>P1 初始化为全高；按方向输出一个低电平；索引达到 7 时切换方向；索引加一后对 8 取余；调用软件延时后重复。保留参考算法的端点重复：D1→…→D8→D8→…→D1→D1，因此基准程序两端 LED 连续点亮约 1 s。</p>
+<p>Delay10ms 按经典 12T、12 MHz 与本次 C51 OPTIMIZE(8,SPEED) 汇编核对，每次调用循环约 10 ms；主循环另有微秒级开销。改变芯片内核、频率或优化设置需重新校核。以下给出完整源码，按指导书要求需要手写的内容须由本人誊写。</p>
+<pre>#include &lt;REGX52.H&gt;
+#include &lt;INTRINS.H&gt;
+#ifndef STEP_MS
+#define STEP_MS 500
+#endif
+#ifndef PATTERN
+#define PATTERN 0
+#endif
+/* AT89C52, 12 MHz, classic 12T core. Active-low LEDs on P1. */
+/* Software delay: nominal 10 ms; inspect generated code for calibration. */
+void Delay10ms(void)
+{
+    unsigned char i, j;
+    /* 12 NOPs compensate loop overhead for this C51 build. */
+    _nop_(); _nop_(); _nop_(); _nop_();
+    _nop_(); _nop_(); _nop_(); _nop_();
+    _nop_(); _nop_(); _nop_(); _nop_();
+    i = 20;
+    do {
+        j = 248;
+        while (--j);
+    } while (--i);
+}
+void DelayStep(void)
+{
+    unsigned char n;
+    for (n = 0; n &lt; STEP_MS / 10; ++n) Delay10ms();
+}
+void main(void)
+{
+    unsigned char index = 0;
+    bit forward = 1;
+    P1 = 0xFF;
+    while (1) {
+#if PATTERN == 1
+        P1 = (index &amp; 1) ? 0xAA : 0x55;
+#else
+        if (forward) P1 = ~(0x01 &lt;&lt; index);
+        else P1 = ~(0x80 &gt;&gt; index);
+        if (index == 7) forward = !forward;
+#endif
+        index = (index + 1) % 8;
+        DelayStep();
+    }
+}
+
+</pre>
+<h2>结果与证据</h2><table><tr><th>工程</th><th>标称步进</th><th>实际观察</th></tr>
+<tr><td>flow_500</td><td>500 ms</td><td>17 帧：1,2,3,4,5,6,7,8,8,7,6,5,4,3,2,1,1；时间 0.25～8.28 s</td></tr>
+<tr><td>flow_250</td><td>250 ms</td><td>9 帧：1～8、8；流水加快</td></tr>
+<tr><td>flow_1000</td><td>1000 ms</td><td>9 帧：1～8、8；流水减慢</td></tr>
+<tr><td>alternate_500</td><td>500 ms</td><td>6 帧：D2/D4/D6/D8 与 D1/D3/D5/D7 交替</td></tr></table>
+<p>四种固件编译零警告、零错误且通过 HEX 校验。四个原生 SDF 验证了元件数、八路 LED 与电阻网络及复位网络。41 帧均与预期灯位一致；定时请求超调不超过 3 ms 容差。这里的采样间隔不是示波器测得的 LED 电气边沿周期，不据此声称精确时序测量。</p>
+<img src="Proteus/Evidence/final/flow_500_schematic.png" alt="完整电路原生截图">
+<p>下图为 500 ms 程序的原生采样画面拼接；顶部是实际仿真时间。</p>
+<img src="Proteus/Evidence/final/flow_500_contact.png" alt="整轮往返采样">
+<p>原图、时间 JSON、原生 SDF 和采样 CSV 在 Proteus/Evidence/final。流水灯采样回放.gif 是离散截图回放，不是连续录屏。</p>
+<h2>思考题与结论</h2><p>减小软件延时会加快流水速度，增大延时会减慢。低有效接法下，交替写 0x55 和 0xAA 可让偶数灯组和奇数灯组交替点亮。若不希望端点重复，可改为到达端点后立即反向递减/递增灯位；本次为对应参考算法保留重复行为。</p>
+<p>本实验支持的结论是：有效电平必须由接线决定；同样的延时源码会受到内核、频率与编译优化影响；运行时间推进本身不能证明 LED 正确，需同时检查网表和输出。个人心得可在亲自运行后补充：________________。</p>
+<h2>验证边界</h2><ul><li>额外测试确认按钮改变 RST 电平，但没有观察到从 D1 重启，原因未确认，不能称“复位通过”。</li>
+<li>完整电路的自动关闭留下后台进程并超时；已仅清理本次自有测试进程。运行中的网表、时间和截图有效，但附带日志不保证包含正常关闭后的完整尾部。</li>
+<li>未进行实板烧录、示波器边沿测量或 STC-ISP 生成器操作；这些不计入已完成项。原电子时钟工程未改动。</li></ul></body></html>

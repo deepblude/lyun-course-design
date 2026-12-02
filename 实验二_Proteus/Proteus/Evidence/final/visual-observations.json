@@ -1,0 +1,725 @@
+{
+  "flow_500": [
+    {
+      "index": 0,
+      "time_seconds": 0.25,
+      "red_pixel_counts": [
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        1
+      ]
+    },
+    {
+      "index": 1,
+      "time_seconds": 0.75,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        2
+      ]
+    },
+    {
+      "index": 2,
+      "time_seconds": 1.25,
+      "red_pixel_counts": [
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        3
+      ]
+    },
+    {
+      "index": 3,
+      "time_seconds": 1.75,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        4
+      ]
+    },
+    {
+      "index": 4,
+      "time_seconds": 2.252499999999999,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        5
+      ]
+    },
+    {
+      "index": 5,
+      "time_seconds": 2.7549999999999972,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96
+      ],
+      "lit_leds": [
+        6
+      ]
+    },
+    {
+      "index": 6,
+      "time_seconds": 3.2574999999999954,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        7
+      ]
+    },
+    {
+      "index": 7,
+      "time_seconds": 3.7599999999999936,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    },
+    {
+      "index": 8,
+      "time_seconds": 4.262499999999992,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    },
+    {
+      "index": 9,
+      "time_seconds": 4.764999999999991,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        7
+      ]
+    },
+    {
+      "index": 10,
+      "time_seconds": 5.267499999999989,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96
+      ],
+      "lit_leds": [
+        6
+      ]
+    },
+    {
+      "index": 11,
+      "time_seconds": 5.769999999999988,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        5
+      ]
+    },
+    {
+      "index": 12,
+      "time_seconds": 6.272499999999987,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        4
+      ]
+    },
+    {
+      "index": 13,
+      "time_seconds": 6.774999999999985,
+      "red_pixel_counts": [
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        3
+      ]
+    },
+    {
+      "index": 14,
+      "time_seconds": 7.277499999999984,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        2
+      ]
+    },
+    {
+      "index": 15,
+      "time_seconds": 7.7799999999999825,
+      "red_pixel_counts": [
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        1
+      ]
+    },
+    {
+      "index": 16,
+      "time_seconds": 8.279999999999983,
+      "red_pixel_counts": [
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        1
+      ]
+    }
+  ],
+  "flow_250": [
+    {
+      "index": 0,
+      "time_seconds": 0.25,
+      "red_pixel_counts": [
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        1
+      ]
+    },
+    {
+      "index": 1,
+      "time_seconds": 0.500475914755,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        2
+      ]
+    },
+    {
+      "index": 2,
+      "time_seconds": 0.750475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        3
+      ]
+    },
+    {
+      "index": 3,
+      "time_seconds": 1.000475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        4
+      ]
+    },
+    {
+      "index": 4,
+      "time_seconds": 1.250475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        5
+      ]
+    },
+    {
+      "index": 5,
+      "time_seconds": 1.500475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96
+      ],
+      "lit_leds": [
+        6
+      ]
+    },
+    {
+      "index": 6,
+      "time_seconds": 1.750475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        7
+      ]
+    },
+    {
+      "index": 7,
+      "time_seconds": 2.000475914755,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    },
+    {
+      "index": 8,
+      "time_seconds": 2.250765913567,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    }
+  ],
+  "flow_1000": [
+    {
+      "index": 0,
+      "time_seconds": 0.25,
+      "red_pixel_counts": [
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        1
+      ]
+    },
+    {
+      "index": 1,
+      "time_seconds": 1.2499999999999996,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        2
+      ]
+    },
+    {
+      "index": 2,
+      "time_seconds": 2.252499999999999,
+      "red_pixel_counts": [
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        3
+      ]
+    },
+    {
+      "index": 3,
+      "time_seconds": 3.2549999999999955,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        4
+      ]
+    },
+    {
+      "index": 4,
+      "time_seconds": 4.257499999999992,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96,
+        96
+      ],
+      "lit_leds": [
+        5
+      ]
+    },
+    {
+      "index": 5,
+      "time_seconds": 5.259999999999989,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96,
+        96
+      ],
+      "lit_leds": [
+        6
+      ]
+    },
+    {
+      "index": 6,
+      "time_seconds": 6.262499999999986,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        7
+      ]
+    },
+    {
+      "index": 7,
+      "time_seconds": 7.264999999999983,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    },
+    {
+      "index": 8,
+      "time_seconds": 8.264999999999983,
+      "red_pixel_counts": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        289
+      ],
+      "lit_leds": [
+        8
+      ]
+    }
+  ],
+  "alternate_500": [
+    {
+      "index": 0,
+      "time_seconds": 0.25,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289
+      ],
+      "lit_leds": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "index": 1,
+      "time_seconds": 0.75,
+      "red_pixel_counts": [
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "index": 2,
+      "time_seconds": 1.25,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289
+      ],
+      "lit_leds": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "index": 3,
+      "time_seconds": 1.75,
+      "red_pixel_counts": [
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "index": 4,
+      "time_seconds": 2.252499999999999,
+      "red_pixel_counts": [
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289
+      ],
+      "lit_leds": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "index": 5,
+      "time_seconds": 2.7549999999999972,
+      "red_pixel_counts": [
+        289,
+        96,
+        289,
+        96,
+        289,
+        96,
+        289,
+        96
+      ],
+      "lit_leds": [
+        1,
+        3,
+        5,
+        7
+      ]
+    }
+  ]
+}

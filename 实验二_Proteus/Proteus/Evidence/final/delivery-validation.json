@@ -1,0 +1,9 @@
+{
+  "main_experiment_verified": true,
+  "sample_count": 41,
+  "native_netlist_projects": 4,
+  "reset_restart_verified": false,
+  "normal_close_verified": false,
+  "electrical_edge_timing_measured": false,
+  "stc_isp_generator_used": false
+}

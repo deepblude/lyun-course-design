@@ -1,0 +1,12 @@
+* text=auto
+*.pdf binary
+*.doc binary
+*.docx binary
+*.pdsprj binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.emz binary
+*.wmz binary
+*.mso binary
+*.thmx binary
