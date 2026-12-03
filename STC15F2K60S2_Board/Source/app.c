@@ -14,7 +14,7 @@
 static unsigned char ui_mode = MODE_CLOCK, time_page = 0, edit_field = 0;
 static unsigned char edit_hour = 0, edit_minute = 0;
 static unsigned int query_year = 2026;
-static unsigned char query_month = 1, query_day = 1, query_weekday = 1;
+static unsigned char query_month = 12, query_day = 3, query_weekday = 4;
 
 /* 改年或月后，把超出本月范围的日修正到月末。 */
 static void date_clamp(void)
@@ -115,7 +115,10 @@ static void display_render(void)
     if (ui_mode == MODE_WEEKDAY) {
         frame[0] = frame[1] = frame[2] = SEG_DASH;
         frame[3] = display_digit(query_weekday);
-    } else if (ui_mode == MODE_CLOCK && time_page) frame[3] &= 0x7F;
+    } else if (ui_mode == MODE_CLOCK && time_page) {
+        /* 第二位的小数点位于四位数字中间；低有效段码清 bit7 点亮。 */
+        frame[1] &= 0x7F;
+    }
     else if (!visible) {
         if ((ui_mode == MODE_SET_TIME && edit_field == 0) ||
             (ui_mode == MODE_DATE && edit_field <= 1)) {

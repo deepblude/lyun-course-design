@@ -1,6 +1,6 @@
 # 当前代码骨架与接口
 
-2026-12-01 模块化正式构建；K1 长按切灯效，不接入 ADC 按键。所有路径相对电子时钟工程。厂商头文件及 STARTUP.A51 未修改。
+2026-12-03 灯效、初始日期与小数点更新；K1 长按切灯效，不接入 ADC 按键。所有路径相对电子时钟工程。厂商头文件及 STARTUP.A51 未修改。
 
 
 ## Include/app.h
@@ -758,7 +758,7 @@ void timer0_init(void);
 static unsigned char ui_mode = MODE_CLOCK, time_page = 0, edit_field = 0;
 static unsigned char edit_hour = 0, edit_minute = 0;
 static unsigned int query_year = 2026;
-static unsigned char query_month = 1, query_day = 1, query_weekday = 1;
+static unsigned char query_month = 12, query_day = 3, query_weekday = 4;
 ```
 
 - `static void date_clamp(void)`：修正查询日期。
@@ -842,7 +842,7 @@ static unsigned char scan_index = 0;
 
 ## Source/led_effect.c
 
-内部常量：LED_STEP_MS=200；code unsigned char flow[14]、converge[6]。状态：unsigned char mode/effect/step=0；volatile unsigned int elapsed_ms=0。
+内部常量：LED_STEP_MS=200；code unsigned char fill[16]、dark[8]、chase[8]、layers[8]。状态：unsigned char mode/effect/step=0；volatile unsigned int elapsed_ms=0。
 
 - `static void effect_output(void)`：输出当前灯形。
 - `void led_effect_init(void)`：初始化自动灯效。
